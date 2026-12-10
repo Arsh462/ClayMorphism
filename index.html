@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arshara PS - Java Full Stack Developer portfolio">
+    <title>Arshara PS | Portfolio</title>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+    <!-- font awesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap-utilities.min.css">
+
+    <!-- css link -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <input type="checkbox" id="theme-check" class="theme-check" aria-label="Dark mode">
+
+    <header class="nav-wrap">
+        <nav class="nav clay" aria-label="Main navigation">
+            <input type="checkbox" id="nav-check" class="nav-check" aria-label="Toggle menu">
+            <a href="#home" class="brand">Arshara PS</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions d-flex align-items-center gap-2 flex-shrink-0">
+                <label for="theme-check" class="theme-toggle clay-sm" aria-label="Switch light or dark mode">
+                    <i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i>
+                    <span class="tt-text tt-dark">Dark</span><span class="tt-text tt-light">Light</span>
+                </label>
+                <label for="nav-check" class="nav-toggle clay-sm" aria-hidden="true"><i class="fa-solid fa-bars"></i><i class="fa-solid fa-xmark"></i></label>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!--  HOME-->
+        <section class="section" id="home">
+            <div class="container">
+              <div class="row align-items-center g-4 hero">
+
+                <div class="col-lg-7 hero-text text-center text-lg-start">
+                    <h1>Hi, I'm <span class="name">Arshara PS</span></h1>
+                    <p class="role clay-sm">
+                        <i class="fa-solid fa-code"></i>
+                        <span>I'm a&nbsp;</span>
+                        <strong class="rotator">
+                            <span>Java Full Stack Developer</span>
+                            <span>Responsive Web Builder</span>
+                            <span>Quick Learner</span>
+                            <span>Curious Problem Solver</span>
+                        </strong>
+                    </p>
+                    <p class="hero-bio mx-auto mx-lg-0">
+                        I build full stack applications with Java, craft responsive websites, and turn data into
+                        interactive dashboards. Currently working as a Java Full Stack developer at Login360, Chennai.
+                    </p>
+
+                    <div class="hero-actions d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start gap-3 mb-4">
+                        <a href="#projects" class="btn btn-pink">View Projects <i class="fa-solid fa-arrow-right-long"></i></a>
+                        <a href="#contact" class="btn btn-cream">Contact Me</a>
+                        <div class="socials d-flex gap-3">
+                            <a href="https://github.com/Arsh462" target="_blank" rel="noopener" class="social clay-sm" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/arshara-ps" target="_blank" rel="noopener" class="social clay-sm" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="mailto:psarshara@gmail.com" class="social clay-sm" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="stats mx-auto mx-lg-0">
+                        <div class="stat clay-sm"><strong>3</strong><span>Projects</span></div>
+                        <div class="stat clay-sm"><strong>8</strong><span>Skills</span></div>
+                        <div class="stat stat-wide clay-sm"><strong>Java Full Stack</strong><span>Login360</span></div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 d-flex justify-content-center order-first order-lg-last">
+                <div class="hero-visual" aria-hidden="false">
+                    <div class="blob"></div>
+                    <div class="orbit-track"></div>
+                    <div class="orbit">
+                        <span class="sat clay-sm" style="--a:0deg"   title="Java"><i class="fa-brands fa-java"></i></span>
+                        <span class="sat clay-sm" style="--a:60deg"  title="HTML"><i class="fa-brands fa-html5"></i></span>
+                        <span class="sat clay-sm" style="--a:120deg" title="CSS"><i class="fa-brands fa-css3-alt"></i></span>
+                        <span class="sat clay-sm" style="--a:180deg" title="SQL"><i class="fa-solid fa-database"></i></span>
+                        <span class="sat clay-sm" style="--a:240deg" title="GitHub"><i class="fa-brands fa-github"></i></span>
+                        <span class="sat clay-sm" style="--a:300deg" title="JavaScript"><i class="fa-brands fa-js"></i></span>
+                    </div>
+                    <div class="avatar clay">
+                        <span class="initials">AP</span>
+                        <!-- profile pic <img src="Assests/profile.jpg" alt="Arshara PS">  -->
+                    </div>
+                </div>
+                </div>
+
+              </div>
+            </div>
+        </section>
+
+        <!-- about -->
+        <section class="section" id="about">
+            <div class="container">
+                <header class="sec-head text-center reveal">
+                    <span class="eyebrow clay-sm">About</span>
+                    <h2>A little about me</h2>
+                </header>
+
+                <div class="about-grid row g-4">
+                    <div class="col-lg-7">
+                    <article class="card clay about-intro h-100 reveal">
+                        <h3>Introduction</h3>
+                        <p>
+                            I'm passionate about exploring the world of Java Full Stack Development and building
+                            applications that bring ideas to life. I enjoy learning new technologies, solving problems,
+                            and experimenting with different tools across the development stack. I'm always excited to
+                            take on new challenges, expand my skills, and explore opportunities where I can grow as a
+                            developer while contributing to meaningful projects.
+                        </p>
+                        <div class="chips d-flex flex-wrap gap-2">
+                            <span class="chip clay-sm">Java Full Stack</span>
+                            <span class="chip clay-sm">Responsive Web</span>
+                            <span class="chip clay-sm">Data Dashboards</span>
+                            <span class="chip clay-sm chip-pink">Learning JavaScript</span>
+                        </div>
+                    </article>
+                    </div>
+
+                    <div class="col-lg-5">
+                    <div class="timeline d-flex flex-column gap-4 h-100">
+                        <article class="card clay timeline-item d-flex align-items-center gap-3 flex-fill reveal">
+                            <div class="icon-badge clay-sm"><i class="fa-solid fa-chalkboard-user"></i></div>
+                            <div>
+                                <h4>Java Full Stack</h4>
+                                <p>Login360</p>
+                                <p class="meta">Sep 2026 - Now &middot; Chennai, India</p>
+                            </div>
+                        </article>
+                        <article class="card clay timeline-item d-flex align-items-center gap-3 flex-fill reveal">
+                            <div class="icon-badge clay-sm"><i class="fa-solid fa-user-graduate"></i></div>
+                            <div>
+                                <h4>BE CSE</h4>
+                                <p>Tagore Engineering College</p>
+                                <p class="meta">Oct 2020 - June 2024 &middot; Chennai, India</p>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- skills -->
+        <section class="section" id="skills">
+            <div class="container">
+                <header class="sec-head text-center reveal">
+                    <span class="eyebrow clay-sm">Skills</span>
+                    <h2>Tools I work with</h2>
+                </header>
+
+                <div class="skills-grid row row-cols-2 row-cols-lg-4 g-4">
+                    <div class="col"><div class="skill clay h-100 reveal"><i class="fa-brands fa-java"></i><h4>Java</h4></div></div>
+                    <div class="col"><div class="skill clay h-100 reveal"><i class="fa-brands fa-html5"></i><h4>HTML</h4></div></div>
+                    <div class="col"><div class="skill clay h-100 reveal"><i class="fa-brands fa-css3-alt"></i><h4>CSS</h4></div></div>
+                    <div class="col"><div class="skill clay h-100 reveal"><i class="fa-solid fa-database"></i><h4>SQL</h4></div></div>
+                    <div class="col"><div class="skill clay h-100 reveal"><i class="fa-brands fa-github"></i><h4>GitHub</h4></div></div>
+                    <div class="col"><div class="skill clay h-100 reveal"><i class="fa-brands fa-js"></i><h4>JavaScript</h4><span class="learning">Learning</span></div></div>
+                    <div class="col"><div class="skill clay h-100 reveal"><i class="fa-brands fa-bootstrap"></i><h4>Bootstrap</h4></div></div>
+                    <div class="col"><div class="skill clay h-100 reveal"><i class="fa-brands fa-python"></i><h4>Python</h4></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- projects -->
+        <section class="section" id="projects">
+            <div class="container">
+                <header class="sec-head text-center reveal">
+                    <span class="eyebrow clay-sm">Projects</span>
+                    <h2>Things I've built</h2>
+                </header>
+
+                <div class="carousel reveal" aria-roledescription="carousel" aria-label="Projects">
+                    <input type="radio" name="proj" id="proj-1" class="car-radio" aria-label="Show project 1" checked>
+                    <input type="radio" name="proj" id="proj-2" class="car-radio" aria-label="Show project 2">
+                    <input type="radio" name="proj" id="proj-3" class="car-radio" aria-label="Show project 3">
+
+                    <div class="car-viewport">
+                    <div class="car-track">
+
+                        <article class="project clay" aria-roledescription="slide" aria-label="Project 1 of 3">
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    
+                                    <div class="proj-img h-100">
+                                        <i class="fa-solid fa-cake-candles"></i>
+                                        <img src="Assests/cake_shop_project.png" alt="Maison de Pastry website preview" loading="lazy">
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="proj-body h-100">
+                                        <h3>Maison de Pastry &ndash; Responsive Bakery Website</h3>
+                                        <ul>
+                                            <li>Developed a bakery website using HTML, CSS, and Bootstrap with a visually appealing, responsive layout.</li>
+                                            <li>Designed product category sections, image carousels, navigation menus, and dedicated login and sign-up pages.</li>
+                                            <li>Implemented a custom color theme with light/dark mode styling and a customer reviews carousel.</li>
+                                            <li>Styled the interface in a glassmorphism look, using frosted, translucent glass panels with soft blur effects.</li>
+                                        </ul>
+                                        <div class="chips d-flex flex-wrap gap-2">
+                                            <span class="chip clay-sm">HTML</span>
+                                            <span class="chip clay-sm">CSS</span>
+                                            <span class="chip clay-sm">Bootstrap</span>
+                                        </div>
+                                        <a href="https://maison-de-pastry.vercel.app/" target="_blank" rel="noopener" class="btn btn-pink">View Live <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        
+                        <article class="project clay" aria-roledescription="slide" aria-label="Project 2 of 3">
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="proj-img h-100">
+                                        <i class="fa-solid fa-film"></i>
+                                        <img src="Assests/Netflix_.png" alt="Netflix analytics dashboard preview" loading="lazy">
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="proj-body h-100">
+                                        <h3>Netflix Content &amp; Catalog Analytics Dashboard</h3>
+                                        <ul>
+                                            <li>Designed an interactive Tableau dashboard analyzing 4,265+ Netflix titles across global markets, release years (2008&ndash;2020), genres, and maturity ratings.</li>
+                                            <li>Built dynamic filter controls to drill down by Content Type and Title and show title-specific metadata (duration, release year, genre, and synopsis).</li>
+                                            <li>Visualized geographic content distribution with a filled map alongside bar and area charts to highlight top genres and catalog growth trends.</li>
+                                        </ul>
+                                        <div class="chips d-flex flex-wrap gap-2">
+                                            <span class="chip clay-sm">Data Analytics</span>
+                                            <span class="chip clay-sm">Data Visualization</span>
+                                            <span class="chip clay-sm">Tableau</span>
+                                        </div>
+                                        <!-- LINK: goes to the home section for now. When your Tableau link is ready, replace href="#home" with it. -->
+                                        <a href="#home" class="btn btn-pink">View Live <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Project 3 -->
+                        <article class="project clay" aria-roledescription="slide" aria-label="Project 3 of 3">
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <!-- picture: the icon is a placeholder behind the image -->
+                                    <div class="proj-img h-100">
+                                        <i class="fa-solid fa-chart-pie"></i>
+                                        <img src="Assests/prime_dashboard.png" alt="Amazon Prime Video dashboard preview" loading="lazy">
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="proj-body h-100">
+                                        <h3>Amazon Prime Video Content &amp; Catalog Dashboard</h3>
+                                        <ul>
+                                            <li>Built an interactive Power BI dashboard analyzing 9,655 titles across 519 genres, 25 maturity ratings, and 5,771 directors spanning 1920&ndash;2021.</li>
+                                            <li>Visualized audience targeting and genre concentration, identifying 13+ (2,117 titles) as the top maturity rating and Drama (986 titles) as the leading genre.</li>
+                                            <li>Mapped global content availability across regions and plotted release trends via an area chart to show rapid catalog growth after 2000.</li>
+                                        </ul>
+                                        <div class="chips d-flex flex-wrap gap-2">
+                                            <span class="chip clay-sm">Data Analytics</span>
+                                            <span class="chip clay-sm">Data Visualization</span>
+                                            <span class="chip clay-sm">Power BI</span>
+                                        </div>
+                                        <!-- LINK: goes to the home section for now. When your Power BI link is ready, replace href="#home" with it. -->
+                                        <a href="#home" class="btn btn-pink">View Live <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                    </div>
+
+                    <div class="car-controls">
+                        <span class="car-arrows car-prev">
+                            <label for="proj-3" class="car-btn clay-sm" aria-label="Previous project"><i class="fa-solid fa-chevron-left"></i></label>
+                            <label for="proj-1" class="car-btn clay-sm" aria-label="Previous project"><i class="fa-solid fa-chevron-left"></i></label>
+                            <label for="proj-2" class="car-btn clay-sm" aria-label="Previous project"><i class="fa-solid fa-chevron-left"></i></label>
+                        </span>
+                        <div class="car-dots">
+                            <label for="proj-1" class="car-dot" aria-label="Go to project 1"></label>
+                            <label for="proj-2" class="car-dot" aria-label="Go to project 2"></label>
+                            <label for="proj-3" class="car-dot" aria-label="Go to project 3"></label>
+                        </div>
+                        <span class="car-arrows car-next">
+                            <label for="proj-2" class="car-btn clay-sm" aria-label="Next project"><i class="fa-solid fa-chevron-right"></i></label>
+                            <label for="proj-3" class="car-btn clay-sm" aria-label="Next project"><i class="fa-solid fa-chevron-right"></i></label>
+                            <label for="proj-1" class="car-btn clay-sm" aria-label="Next project"><i class="fa-solid fa-chevron-right"></i></label>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="section" id="contact">
+            <div class="container">
+                <header class="sec-head text-center reveal">
+                    <span class="eyebrow clay-sm">Contact</span>
+                    <h2>Let's Connect</h2>
+                </header>
+
+                <div class="contact-grid row g-4">
+                    <div class="col-lg-5">
+                    <div class="card clay contact-info h-100 reveal">
+                        <h3>Get in touch</h3>
+                        <ul class="contact-list d-flex flex-column gap-3 mb-3">
+                            <li class="d-flex align-items-center gap-3">
+                                <span class="icon-badge clay-sm"><i class="fa-solid fa-envelope"></i></span>
+                                <div><h4>Email</h4><a href="mailto:psarshara@gmail.com">psarshara@gmail.com</a></div>
+                            </li>
+                            <li class="d-flex align-items-center gap-3">
+                                <span class="icon-badge clay-sm"><i class="fa-solid fa-location-dot"></i></span>
+                                <div><h4>Location</h4><p>Chennai, Tamil Nadu, India</p></div>
+                            </li>
+                            <li class="d-flex align-items-center gap-3">
+                                <span class="icon-badge clay-sm"><i class="fa-brands fa-github"></i></span>
+                                <div><h4>GitHub</h4><a href="https://github.com/Arsh462" target="_blank" rel="noopener">Arshara PS</a></div>
+                            </li>
+                            <li class="d-flex align-items-center gap-3">
+                                <span class="icon-badge clay-sm"><i class="fa-brands fa-linkedin"></i></span>
+                                <div><h4>LinkedIn</h4><a href="https://www.linkedin.com/in/arshara-ps" target="_blank" rel="noopener">Arshara PS</a></div>
+                            </li>
+                        </ul>
+                        <p class="note">You can contact me through any of the above.</p>
+                    </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                    <form class="card clay contact-form h-100 reveal" action="mailto:psarshara@gmail.com" method="post" enctype="text/plain">
+                        <h3>Send Message</h3>
+                        <div class="form-row row g-3">
+                            <div class="col-md-6">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="Name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email">Email address</label>
+                                <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                            </div>
+                        </div>
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Inquiry" required>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Enter your message." required></textarea>
+                        <button type="submit" class="btn btn-pink"><i class="fa-solid fa-location-arrow"></i> Send Message</button>
+                    </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer d-flex flex-wrap justify-content-center gap-1 column-gap-4">
+        <span>Arshara PS</span>
+        <span><i class="fa-regular fa-copyright"></i> Crafted with precision.</span>
+    </footer>
+</body>
+</html>
